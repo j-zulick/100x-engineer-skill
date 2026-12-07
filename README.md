@@ -475,6 +475,8 @@ If 100x has saved you time, this is a direct way to keep it going. Thank you.
 
 See [NOTICE.md](NOTICE.md) and [UPSTREAM.md](UPSTREAM.md).
 
+This copy is a fork of [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill). All of 100x is the upstream project's work. The fork adds one example: [release readiness for a CLI change](docs/examples/release-readiness/README.md), a replay that shows when a change can ship and when stale evidence puts it on hold.
+
 MIT. See [LICENSE](LICENSE).
 
 <p align="center">

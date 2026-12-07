@@ -1,0 +1,6 @@
+{
+  "name": "tally-example",
+  "private": true,
+  "type": "module",
+  "description": "Synthetic CLI used by the 100x release-readiness example"
+}
